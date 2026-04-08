@@ -2298,6 +2298,188 @@ Layer 7: Application Layer
    • Example: Web browser, email client, file sharing.
 
 Memory Aid: "Please Do Not Throw Sausage Pizza Away" (Physical → Application).`
+      },
+      {
+        id: 13,
+        question: "Explain the role of network protocols in data communication.",
+        answer: `Definition:
+• Network protocols are sets of rules that govern how data is formatted, transmitted, and received across a network.
+• They ensure different devices and systems can communicate reliably.
+
+Role of Protocols in Data Communication:
+
+1. Data Formatting:
+   • Protocols define how data is structured into packets.
+   • Each packet has a header (address info) and payload (actual data).
+   • Ensures the receiver can understand the data format.
+
+2. Addressing:
+   • IP protocol assigns unique addresses to every device.
+   • Ensures data reaches the correct destination.
+   • IPv4 (e.g., 192.168.1.1) and IPv6 (for more addresses).
+
+3. Routing:
+   • Protocols determine the best path for data to travel.
+   • Routers use routing protocols (OSPF, BGP) to find optimal routes.
+
+4. Error Detection & Correction:
+   • Protocols check if data arrived correctly.
+   • TCP uses checksums and acknowledgments.
+   • If data is corrupted or lost, it is re-sent.
+
+5. Flow Control:
+   • Prevents the sender from overwhelming the receiver.
+   • TCP adjusts sending speed based on receiver's capacity.
+
+6. Connection Management:
+   • TCP uses a "three-way handshake" to establish connection:
+     - SYN → SYN-ACK → ACK.
+   • Ensures both devices are ready before data transfer begins.
+
+7. Security:
+   • Protocols like HTTPS, SSL/TLS encrypt data during transmission.
+   • Prevents eavesdropping and tampering.
+
+8. Multiplexing:
+   • Allows multiple applications to use the network simultaneously.
+   • Port numbers identify different services (HTTP = 80, HTTPS = 443).
+
+Key Protocols and Their Roles:
+   • TCP — Reliable, ordered data delivery.
+   • UDP — Fast, unreliable delivery (streaming, gaming).
+   • HTTP/HTTPS — Web page access.
+   • FTP — File transfer.
+   • SMTP — Email sending.
+   • DNS — Domain name to IP address resolution.
+   • DHCP — Automatic IP address assignment.
+
+Key Point:
+• Without protocols, network communication would be chaotic and unreliable.`
+      },
+      {
+        id: 14,
+        question: "Explain the concept of IP addressing and subnetting.",
+        answer: `A) IP Addressing:
+
+Definition:
+• An IP (Internet Protocol) address is a unique numerical label assigned to every device connected to a network.
+• It identifies the device and its location on the network.
+
+Types of IP Addresses:
+
+1. IPv4 (Internet Protocol Version 4):
+   • Format: Four numbers separated by dots (e.g., 192.168.1.1).
+   • Each number ranges from 0 to 255.
+   • Total: About 4.3 billion unique addresses.
+   • Problem: Running out of addresses due to internet growth.
+
+2. IPv6 (Internet Protocol Version 6):
+   • Format: Eight groups of hexadecimal numbers (e.g., 2001:0db8:85a3::8a2e:0370:7334).
+   • Total: 340 undecillion addresses (practically unlimited).
+   • Designed to replace IPv4.
+
+Classes of IPv4 Addresses:
+   • Class A: 1.0.0.0 to 126.0.0.0 — Large networks.
+   • Class B: 128.0.0.0 to 191.255.0.0 — Medium networks.
+   • Class C: 192.0.0.0 to 223.255.255.0 — Small networks.
+   • Class D: 224.0.0.0 to 239.255.255.255 — Multicasting.
+   • Class E: 240.0.0.0 to 255.255.255.255 — Reserved.
+
+Types Based on Scope:
+   • Public IP — Unique on the internet, assigned by ISP.
+   • Private IP — Used within a local network (e.g., 192.168.x.x).
+   • Static IP — Permanently assigned, does not change.
+   • Dynamic IP — Temporarily assigned by DHCP, can change.
+
+B) Subnetting:
+
+Definition:
+• Subnetting is dividing a large network into smaller sub-networks (subnets).
+
+Purpose:
+   • Efficient use of IP addresses.
+   • Improved network performance (less broadcast traffic).
+   • Better security (isolate departments).
+   • Easier management.
+
+How It Works:
+   • Uses a Subnet Mask to divide IP address into:
+     - Network part — Identifies the network.
+     - Host part — Identifies the device.
+   • Example: IP 192.168.1.10, Subnet Mask 255.255.255.0
+     - Network: 192.168.1.0
+     - Host: .10
+     - This subnet can have 254 devices.
+
+Common Subnet Masks:
+   • 255.0.0.0 (/8) — Class A.
+   • 255.255.0.0 (/16) — Class B.
+   • 255.255.255.0 (/24) — Class C.`
+      },
+      {
+        id: 15,
+        question: "Discuss the applications and services of the Internet.",
+        answer: `Definition:
+• The Internet is a global network of interconnected computers that provides various services and applications to billions of users.
+
+Major Internet Services and Applications:
+
+1. World Wide Web (WWW):
+   • Collection of billions of web pages linked by hyperlinks.
+   • Accessed through web browsers (Chrome, Firefox, Safari).
+   • Uses HTTP/HTTPS protocol.
+
+2. Email (Electronic Mail):
+   • Sending and receiving messages electronically.
+   • Protocols: SMTP (send), POP3/IMAP (receive).
+   • Examples: Gmail, Outlook, Yahoo Mail.
+
+3. File Transfer (FTP):
+   • Uploading and downloading files between computers.
+   • Secure version: SFTP.
+
+4. Social Media:
+   • Platforms for communication, sharing, and networking.
+   • Examples: Facebook, Instagram, Twitter, LinkedIn.
+
+5. E-Commerce:
+   • Buying and selling goods/services online.
+   • Examples: Amazon, Flipkart, eBay.
+   • Includes online banking and digital payments (UPI, PayPal).
+
+6. Video Conferencing:
+   • Real-time video and audio communication.
+   • Examples: Zoom, Google Meet, Microsoft Teams.
+
+7. Cloud Services:
+   • Online storage, computing, and software.
+   • Examples: Google Drive, Dropbox, AWS, Microsoft 365.
+
+8. Online Education (E-Learning):
+   • Online courses, virtual classrooms.
+   • Examples: Coursera, Khan Academy, Udemy.
+
+9. Entertainment:
+   • Streaming music and videos (Netflix, YouTube, Spotify).
+   • Online gaming (multiplayer games).
+
+10. Search Engines:
+    • Find information from billions of web pages.
+    • Examples: Google, Bing, DuckDuckGo.
+
+11. VoIP (Voice over Internet Protocol):
+    • Making phone calls over the internet.
+    • Examples: WhatsApp calls, Skype, Google Voice.
+
+12. Online Banking:
+    • Managing bank accounts, transfers, bill payments online.
+
+13. Telemedicine:
+    • Doctor consultations via video call.
+    • Examples: Practo, Teladoc.
+
+Key Point:
+• The internet has transformed every aspect of life — communication, education, business, healthcare, and entertainment.`
       }
     ]
   },
